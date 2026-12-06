@@ -1,0 +1,6 @@
+EllipseShape	69	104	253	288
+LineShape	90	237	220	148
+CubeShape	802	390	354	86
+LineOOShape	484	259	673	205
+RectShape	107	350	289	416
+PointShape	309	79	309	79
