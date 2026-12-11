@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Графік функції</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <form id="controls" novalidate>
+      <label>y = 
+        <input id="formula" value="sin(x)" maxlength="200" spellcheck="false">
+      </label>
+      <p>Операції + − * / ^, дужки, x, pi, e.
+        Функції sin, cos, tan, sqrt, abs, ln, exp.
+        Множення записуйте через *, десяткові дроби через крапку.</p>
+      <div class="limits">
+        <label>x мін.<input type="number" id="xmin" value="-6" step="any"></label>
+        <label>x макс.<input type="number" id="xmax" value="6" step="any"></label>
+        <label>y мін.<input type="number" id="ymin" value="-3" step="any"></label>
+        <label>y макс.<input type="number" id="ymax" value="3" step="any"></label>
+        <button>Побудувати</button>
+      </div>
+    </form>
+    <section>
+      <h2 id="caption"></h2>
+      <canvas id="canvas" width="960" height="420" aria-labelledby="caption"></canvas>
+    </section>
+    <p id="status" role="status"></p>
+  </main>
+  <script src="formula.js"></script>
+  <script src="plot.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

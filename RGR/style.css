@@ -1,0 +1,13 @@
+body { margin: 20px; color: #171717; font: 16px Arial, sans-serif; }
+main { max-width: 960px; margin: 0 auto; }
+h1 { margin: 0 0 16px; font-size: 24px; }
+form > label { font-weight: bold; }
+input, button { padding: 3px 6px; font: inherit; }
+#formula { width: min(360px, 90%); }
+form p { font-size: 14px; }
+.limits { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.limits input { width: 70px; }
+h2 { font-size: 18px; margin: 18px 0 6px; overflow-wrap: anywhere; }
+canvas { display: block; width: 100%; height: auto; border: 1px solid #999; }
+#status { font-size: 14px; }
+.error { color: #a00000; }
